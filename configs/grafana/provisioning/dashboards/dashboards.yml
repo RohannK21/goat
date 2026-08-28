@@ -1,0 +1,12 @@
+# Loads dashboard JSON files into Grafana's Goat folder.
+apiVersion: 1
+
+providers:
+  - name: Goat dashboards
+    orgId: 1
+    folder: Goat
+    type: file
+    disableDeletion: true
+    editable: false
+    options:
+      path: /var/lib/grafana/dashboards
