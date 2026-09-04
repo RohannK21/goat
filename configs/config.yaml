@@ -1,0 +1,12 @@
+# Settings for the Go collector foundation; Prometheus uses configs/prometheus.yml.
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+collector:
+  scrape_interval: 15s
+
+targets:
+  - name: "local-exporter"
+    url: "http://localhost:9100/metrics"
+    enabled: true

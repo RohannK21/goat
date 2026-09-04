@@ -1,0 +1,15 @@
+# Keep generated files, local secrets, and editor settings out of Git.
+# Go build and test outputs
+/bin/
+/coverage.out
+/coverage.html
+
+# Local environment and editor files
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Local runtime data
+/data/
+ABOUT_PROJECT.txt
