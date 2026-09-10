@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GoAT — Go Autonomous Troubleshooter
 
 GoAT is an observability platform built around Go, Prometheus, and Grafana. Phase 1 runs a local host exporter, scrapes it with Prometheus, and provisions a Grafana dashboard for CPU, memory, load, filesystem, and network metrics.
@@ -53,3 +54,7 @@ make check
 ```
 
 Prometheus scrape settings are in [`configs/prometheus.yml`](configs/prometheus.yml); Grafana datasource, dashboard provisioning, and dashboard JSON are under [`configs/grafana`](configs/grafana).
+=======
+# Go.A.T
+Go Autonomous Troubleshooter
+>>>>>>> origin/main
